@@ -1,0 +1,88 @@
+{
+  "inventory": {
+    "total_demand": 32,
+    "satisfied": 26,
+    "lost": 6,
+    "ending_inventory_sum": 46,
+    "average_ending_inventory": 3.8333333333333335,
+    "service_level": 0.8125,
+    "number_of_orders": 3,
+    "ordering_cost": 360,
+    "holding_cost": 138,
+    "shortage_cost": 150,
+    "total_cost": 648,
+    "outstanding_orders": {
+      "13": 7
+    }
+  },
+  "random_tests": {
+    "counts": [
+      3,
+      5,
+      7,
+      5
+    ],
+    "chi_square": 1.6,
+    "chi_critical": 7.815,
+    "chi_reject": false,
+    "signs": "+ + + - + - - + + + - - + + - - + + -",
+    "runs": 10,
+    "expected_runs": 13.0,
+    "variance_runs": 3.2333333333333334,
+    "Z": -1.6683839949601456,
+    "runs_reject": false
+  },
+  "variates": {
+    "standard_normal": [
+      -1.3471016583436073,
+      -0.9787266443331782
+    ],
+    "scaled_normal": [
+      39.22318673325114,
+      42.17018684533458
+    ],
+    "poisson": 3
+  },
+  "traffic": [
+    {
+      "vehicle": 1,
+      "position": 1,
+      "initial_speed": 3,
+      "gap": 3,
+      "accelerated": 4,
+      "braked": 3,
+      "randomized": 3,
+      "final_position": 4
+    },
+    {
+      "vehicle": 2,
+      "position": 5,
+      "initial_speed": 2,
+      "gap": 3,
+      "accelerated": 3,
+      "braked": 3,
+      "randomized": 2,
+      "final_position": 7
+    },
+    {
+      "vehicle": 3,
+      "position": 9,
+      "initial_speed": 4,
+      "gap": 3,
+      "accelerated": 4,
+      "braked": 3,
+      "randomized": 3,
+      "final_position": 0
+    }
+  ],
+  "batch_ci": {
+    "mean": 3.1,
+    "sum_squared_deviations": 0.6400000000000001,
+    "sample_variance": 0.09142857142857144,
+    "sample_sd": 0.3023715784073818,
+    "standard_error": 0.10690449676496976,
+    "half_width": 0.2528291348491535,
+    "lower": 2.8471708651508467,
+    "upper": 3.3528291348491535
+  }
+}

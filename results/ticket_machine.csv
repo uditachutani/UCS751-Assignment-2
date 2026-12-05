@@ -1,0 +1,7 @@
+state,coin_5,coin_10,pass_output,change
+q0,q5,q10,0,0
+q5,q10,q15,0,0
+q10,q15,q20,0,0
+q15,q20,q25,0,0
+q20,q5,q10,1,0
+q25,q5,q10,1,5
